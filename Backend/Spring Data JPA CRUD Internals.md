@@ -1,5 +1,5 @@
 ---
-title: "Spring Data JPA CRUD Internals & Implementation"
+title: Spring Data JPA CRUD Internals & Implementation
 tags:
   - java
   - spring-boot

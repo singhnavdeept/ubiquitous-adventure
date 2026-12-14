@@ -1,8 +1,15 @@
 ---
 title: "Database Storage Engines: The Engines Beneath Your Data"
-date: "2026-06-15"
-excerpt: "How InnoDB, RocksDB, and WiredTiger store your bytes on disk, and why the choice between B-trees and LSM trees defines your database's soul."
-tags: ["storage-engines", "innodb", "rocksdb", "wiredtiger", "lsm-trees", "b-trees", "database-internals"]
+date: 2026-06-15
+excerpt: How InnoDB, RocksDB, and WiredTiger store your bytes on disk, and why the choice between B-trees and LSM trees defines your database's soul.
+tags:
+  - storage-engines
+  - innodb
+  - rocksdb
+  - wiredtiger
+  - lsm-trees
+  - b-trees
+  - database-internals
 ---
 
 # Database Storage Engines: The Engines Beneath Your Data

@@ -1,8 +1,15 @@
 ---
-title: "REST API Request/Response Structure, Headers, and Webhook Design"
-date: "2026-06-24"
-excerpt: "How to structure API contracts, what every critical header does, and why webhook callback design—especially for payments—is the hardest reliability problem in integrations."
-tags: ["rest-api", "http-headers", "webhooks", "payment-callbacks", "api-design", "idempotency", "backend"]
+title: REST API Request/Response Structure, Headers, and Webhook Design
+date: 2026-06-24
+excerpt: How to structure API contracts, what every critical header does, and why webhook callback design—especially for payments—is the hardest reliability problem in integrations.
+tags:
+  - rest-api
+  - http-headers
+  - webhooks
+  - payment-callbacks
+  - api-design
+  - idempotency
+  - backend
 ---
 
 # REST API Request/Response Structure, Headers, and Webhook Design

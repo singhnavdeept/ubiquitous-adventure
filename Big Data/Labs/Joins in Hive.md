@@ -1,7 +1,12 @@
 ---
 title: Mastering Joins in HiveQL
 slug: hiveql-joins-complete-guide
-tags: [hive, hiveql, joins, big-data, hadoop]
+tags:
+  - hive
+  - hiveql
+  - joins
+  - big-data
+  - hadoop
 ---
 
 # Mastering Joins in HiveQL

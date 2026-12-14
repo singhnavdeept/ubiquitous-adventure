@@ -8,44 +8,60 @@
         "type": "tabs",
         "children": [
           {
-            "id": "674a258d1bed9b13",
-            "type": "leaf",
-            "state": {
-              "type": "bases",
-              "state": {
-                "file": "Untitled 1.base",
-                "viewName": "Table"
-              },
-              "icon": "lucide-table",
-              "title": "Untitled 1"
-            }
-          },
-          {
-            "id": "0fd9132e262eeba5",
+            "id": "d2cd1ed4bed7c500",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Databases/SQL/2.2 Window Functions.md",
+                "file": "System Design/Deep Dives/Uber.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2.2 Window Functions"
+              "title": "Uber"
+            }
+          },
+          {
+            "id": "e7cd5a85f444cad7",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Untitled.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 432.1256955358753,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Untitled"
+            }
+          },
+          {
+            "id": "584ff5c0eee8afd5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DSA/Questions/Graph Mastery 2000+.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Graph Mastery 2000+"
             }
           },
           {
             "id": "54e1d0afd85b41ac",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "excalidraw",
               "state": {
-                "file": "Cloud and DevOps/01 - Cloud Fundamentals, Linux & Containers/Aux 01 - Computer Networking & VPC Primitives.md",
-                "mode": "source",
-                "source": false
+                "file": "Excalidraw/DBMS 20th oct.md"
               },
-              "icon": "lucide-file",
-              "title": "Aux 01 - Computer Networking & VPC Primitives"
+              "icon": "excalidraw-icon",
+              "title": "DBMS 20th oct"
             }
           }
         ],
@@ -70,7 +86,7 @@
               "state": {
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
@@ -105,9 +121,24 @@
             }
           },
           {
-            "id": "70d8b21b1a83de81",
+            "id": "49f5de331b3f300e",
             "type": "leaf",
             "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Cloud and DevOps/00 - Course Hub & Survival Guide/Study Itinerary & Master Learning Schedule.md",
+                "mode": "preview",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Study Itinerary & Master Learning Schedule"
+            }
+          },
+          {
+            "id": "70d8b21b1a83de81",
+            "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
@@ -115,7 +146,6 @@
                 "mode": "source",
                 "source": false
               },
-              "pinned": true,
               "icon": "lucide-file",
               "title": "Topics To Cover"
             }
@@ -124,7 +154,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 327.77146911621094,
+    "collapsed": true
   },
   "right": {
     "id": "988c8acdabdb7f89",
@@ -210,6 +241,16 @@
               "icon": "lucide-list",
               "title": "Outline of 03 Architecture of K8"
             }
+          },
+          {
+            "id": "ddd528ff7c15df33",
+            "type": "leaf",
+            "state": {
+              "type": "online.tokuhirom.obsidian-pomodoro-plugin",
+              "state": {},
+              "icon": "clock",
+              "title": "Pomodoro timer"
+            }
           }
         ]
       }
@@ -228,58 +269,58 @@
       "command-palette:Open command palette": false,
       "audio-recorder:Start/stop recording": false,
       "bases:Create new base": false,
-      "obsidian-excalidraw-plugin:New drawing": false
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-statusbar-pomo:Start pomodoro": false
     }
   },
-  "active": "cca48b7be13f9dc2",
+  "active": "584ff5c0eee8afd5",
   "lastOpenFiles": [
-    "Cloud and DevOps/00 - Course Hub & Survival Guide/00 - Prerequisite & Auxiliary Knowledge Atlas.md",
-    "Cloud and DevOps/02 - Identity, Access Management & Security/Aux 04 - Identity, Access Management & Cryptographic Foundations.md",
-    "Cloud and DevOps/00 - Course Hub & Survival Guide/INT378 Master Strategy & Curriculum Roadmap.md",
-    "README.md",
-    "Cloud and DevOps/06 - Cloud-Native, Serverless & FinOps/code/lab10-serverless/template.yaml",
-    "Cloud and DevOps/06 - Cloud-Native, Serverless & FinOps/code/lab10-serverless/lambda_function.py",
-    "Cloud and DevOps/05 - Observability, Telemetry & SRE/code/lab08-09-monitoring/prometheus.yml",
-    "Cloud and DevOps/05 - Observability, Telemetry & SRE/code/lab08-09-monitoring/docker-compose.yml",
-    "Cloud and DevOps/05 - Observability, Telemetry & SRE/code/lab08-09-monitoring/alert_rules.yml",
-    "Cloud and DevOps/04 - CI-CD, Agile & DevSecOps Pipelines/code/lab06-07-jenkins-devsecops/Jenkinsfile.devsecops",
-    "Cloud and DevOps/04 - CI-CD, Agile & DevSecOps Pipelines/code/lab06-07-jenkins-devsecops/Jenkinsfile.basic",
-    "Cloud and DevOps/04 - CI-CD, Agile & DevSecOps Pipelines/code/lab06-07-jenkins-devsecops/docker-compose.jenkins.yml",
-    "Cloud and DevOps/03 - Infrastructure as Code (Terraform & CloudFormation)/code/lab05-terraform/variables.tf",
-    "Cloud and DevOps/03 - Infrastructure as Code (Terraform & CloudFormation)/code/lab05-terraform/terraform.tfvars.example",
-    "Cloud and DevOps/07 - Advanced Orchestration & Distributed Resiliency/Rabbit Hole 04 - Distributed Systems Resiliency, Failures & Circuit Breakers.md",
-    "Cloud and DevOps/07 - Advanced Orchestration & Distributed Resiliency/Rabbit Hole 03 - Kubernetes Under the Hood (The Life of a Pod).md",
-    "Cloud and DevOps/06 - Cloud-Native, Serverless & FinOps/Unit 6 - Cloud-Native Development, Serverless & FinOps.md",
-    "Cloud and DevOps/06 - Cloud-Native, Serverless & FinOps/Lab 11 - AWS Cost Explorer, Budgets & FinOps Optimization.md",
-    "Cloud and DevOps/06 - Cloud-Native, Serverless & FinOps/Lab 10 - Serverless Microservice (Lambda, API GW, CloudWatch).md",
-    "Cloud and DevOps/05 - Observability, Telemetry & SRE/Unit 4 - Monitoring, Metrics and Observability.md",
-    "Cloud and DevOps/05 - Observability, Telemetry & SRE/Lab 09 - Grafana Dashboards & Prometheus Data Source.md",
-    "Cloud and DevOps/05 - Observability, Telemetry & SRE/Lab 08 - Prometheus & Node Exporter Metrics & Alerting.md",
-    "Cloud and DevOps/05 - Observability, Telemetry & SRE/Aux 05 - Monitoring Agents, Telemetry & Time-Series Data.md",
-    "Cloud and DevOps/04 - CI-CD, Agile & DevSecOps Pipelines/Unit 3 - Agile and CI-CD Practices for Scalable Systems.md",
-    "Cloud and DevOps/04 - CI-CD, Agile & DevSecOps Pipelines/Lab 07 - DevSecOps Pipeline (SAST, Trivy & Secret Mgmt).md",
-    "Cloud and DevOps/04 - CI-CD, Agile & DevSecOps Pipelines/Lab 06 - Automated CI-CD with Jenkins & GitHub Webhooks.md",
-    "Cloud and DevOps/04 - CI-CD, Agile & DevSecOps Pipelines/Aux 06 - Web Servers, Reverse Proxies & Application Protocols.md",
-    "Cloud and DevOps/01 - Cloud Fundamentals, Linux & Containers/Rabbit Hole 02 - Container Runtime Internals, Syscalls & Escapes.md",
-    "Cloud and DevOps/03 - Infrastructure as Code (Terraform & CloudFormation)/Lab 03 - AWS CloudFormation Templates, Stacks & Rollbacks.md",
-    "Cloud and DevOps/03 - Infrastructure as Code (Terraform & CloudFormation)/Unit 2 - Infrastructure as Code (IaC).md",
-    "Cloud and DevOps/03 - Infrastructure as Code (Terraform & CloudFormation)/Lab 05 - Terraform IaC (EC2, S3 & State Management).md",
-    "Cloud and DevOps/01 - Cloud Fundamentals, Linux & Containers/Unit 1 - Advanced Cloud Infrastructure & Services.md",
-    "Cloud and DevOps/01 - Cloud Fundamentals, Linux & Containers/Rabbit Hole 01 - The Life of a Packet (From Container to Internet and Back).md",
-    "Cloud and DevOps/01 - Cloud Fundamentals, Linux & Containers/Aux 03 - Cloud Compute, Virtualization & Hypervisors.md",
-    "Cloud and DevOps/01 - Cloud Fundamentals, Linux & Containers/Lab 04 - Docker Architecture, Containerization & Hub.md",
-    "Cloud and DevOps/01 - Cloud Fundamentals, Linux & Containers/Lab 01 - AWS EC2, VPC, Security Groups & Web Server.md",
+    "System Design/Deep Dives/Dropbox.md",
+    "System Design/Deep Dives/High Concurrency Booking.md",
+    "System Design/Deep Dives/Redis.md",
+    "Untitled.md",
+    "Untitled.canvas",
+    "1.1 Data Models.md",
+    "Pomodoro Log.md",
+    "Dictionary.md",
+    "Cloud and DevOps/04 - Test/04 - Test (TDD-BDD Quality, DevSecOps Scanners, IaC Plan Testing & VAPT).md",
+    "Cloud and DevOps/03 - Build/03 - Build (Container Runtimes, OverlayFS, Multi-Stage Dockerfiles & Artifacts).md",
+    "Cloud and DevOps/02 - Code/02 - Code (Linux Kernel, Git, Scripting, 12-Factor & IaC Coding).md",
+    "Big Data/2. MapReduce and YARN.md",
+    "Big Data/1. Introduction to Hadoop and HDFS.md",
+    "DSA/Guides/DSA Pattern Questions.md",
+    "System Design/Deep Dives/Uber.md",
+    "System Design/Deep Dives/Stripe Monolith.md",
+    "Cloud and DevOps/00 - Course Hub & Survival Guide/Components of AWS.md",
+    "Cloud and DevOps/00 - Course Hub & Survival Guide/AWS Student Survival & Zero-Cost Playbook.md",
+    "Cloud and DevOps/00 - Course Hub & Survival Guide/00 - DevOps Master Hub & Study Itinerary.md",
+    "Excalidraw/Drawing 2026-06-18 16.59.40.excalidraw.md",
+    "Assets/Pasted image 20261205064223.png",
+    "Assets/Pasted image 20261205063551.png",
+    "Assets/Pasted image 20261205062745.png",
+    "Assets/Pasted image 20261205062640.png",
+    "Cloud and DevOps/01 - Plan/01 - Plan & Cloud Architecture (Agile, VPC, Multi-Account Orgs & IAM Design).md",
+    "Cloud and DevOps/00 - Course Hub & Survival Guide/INT378 Comprehensive Exam & Viva Voce Guide.md",
+    "Cloud and DevOps/06 - Deploy/06 - Deploy (ECS Fargate, ALB, CloudFront-WAF, Lambda & Zero-Downtime Rollouts).md",
+    "Cloud and DevOps/07 - Operate/07 - Operate (Aurora PG, Tenant RLS, SQS-Redis, Resiliency, SSM, Security & Compliance).md",
+    "Cloud and DevOps/07 - Operate/08 - Monitor/08 - Monitor (Prometheus, Grafana, CloudWatch, SRE Incident Triage & FinOps).md",
+    "DSA/Questions/M-ary Tree Lock Unlock.md",
+    "Cloud and DevOps/07 - Operate/08 - Monitor/code/lab08-09-monitoring/prometheus.yml",
+    "Cloud and DevOps/07 - Operate/08 - Monitor/code/lab08-09-monitoring/docker-compose.yml",
+    "Cloud and DevOps/07 - Operate/08 - Monitor/code/lab08-09-monitoring/alert_rules.yml",
+    "Cloud and DevOps/07 - Operate/08 - Monitor/code/lab08-09-monitoring",
+    "Cloud and DevOps/07 - Operate/08 - Monitor/code",
+    "Cloud and DevOps/06 - Deploy/code/lab10-serverless/template.yaml",
+    "Cloud and DevOps/06 - Deploy/code/lab10-serverless/lambda_function.py",
+    "Cloud and DevOps/06 - Deploy/code/lab10-serverless",
+    "Cloud and DevOps/06 - Deploy/code",
+    "Cloud and DevOps/05 - Release/code/lab06-07-jenkins-devsecops/Jenkinsfile.devsecops",
+    "Assets/Pasted image 20261201114408.png",
+    "Assets/Pasted Image 20261129233434_916.png",
+    "Assets/Pasted Image 20261129231917_274.png",
+    "Assets/Pasted Image 20261122012607_415.png",
     "Projects/HN-HIT Predictor/mltranfer.svg",
     "Projects/HN-HIT Predictor/mermaid-diagram.svg",
-    "Projects/HN-HIT Predictor/docker.svg",
-    "Projects/HN-HIT Predictor/cicd.svg",
-    "Projects/HN-HIT predictor/cicd.svg",
-    "Projects/HN-HIT predictor/mermaid-diagram.svg",
-    "Projects/HN-HIT predictor/docker.svg",
-    "Projects/HN-HIT predictor/mltranfer.svg",
-    "Projects/HN-HIT predictor/Untitled.canvas",
-    "Assets/Pasted Image 20261103003713_682.png",
-    "Assets/Pasted Image 20261103003343_130.png",
-    "Untitled.canvas"
+    "Projects/HN-HIT predictor/Untitled.canvas"
   ]
 }

@@ -1,6 +1,13 @@
 ---
-tags: [golang, roadmap, grpc, protobuf, microservices]
-aliases: ["Phase 7: gRPC & Protocol Buffers", "gRPC Deep Dive"]
+tags:
+  - golang
+  - roadmap
+  - grpc
+  - protobuf
+  - microservices
+aliases:
+  - "Phase 7: gRPC & Protocol Buffers"
+  - gRPC Deep Dive
 ---
 
 # Phase 7: gRPC & Protocol Buffers

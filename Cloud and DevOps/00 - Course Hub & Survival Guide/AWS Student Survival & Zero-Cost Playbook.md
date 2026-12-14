@@ -1,14 +1,14 @@
 ---
-title: "AWS Student Account Survival & Zero-Cost Playbook"
+title: AWS Student Account Survival & Zero-Cost Playbook
 course: "INT378: Advancements in Cloud and DevOps"
-category: "reference-guide"
-hub: "[[INT378 Master Strategy & Curriculum Roadmap]]"
-purpose: "Cost Prevention, Guardrails & Account Hygiene"
+category: reference-guide
+hub: "[[00 - DevOps Master Hub & Study Itinerary]]"
+purpose: Cost Prevention, Guardrails & Account Hygiene
 key_focus:
-  - "AWS Budgets Setup"
-  - "Zero-Cost Guardrails"
-  - "Resource Sweeper Scripts"
-  - "LocalStack Emulation"
+  - AWS Budgets Setup
+  - Zero-Cost Guardrails
+  - Resource Sweeper Scripts
+  - LocalStack Emulation
 tags:
   - int378/reference
   - aws

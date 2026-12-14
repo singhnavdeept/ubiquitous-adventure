@@ -1,6 +1,12 @@
 ---
-tags: [golang, roadmap, devops, docker, kubernetes]
-aliases: ["Phase 9: Deployment & DevOps"]
+tags:
+  - golang
+  - roadmap
+  - devops
+  - docker
+  - kubernetes
+aliases:
+  - "Phase 9: Deployment & DevOps"
 ---
 # Phase 9: Deployment & DevOps
 

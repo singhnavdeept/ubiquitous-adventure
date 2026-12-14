@@ -1,5 +1,5 @@
 ---
-title: "C++ DSA & CP Test Prep Tracker"
+title: C++ DSA & CP Test Prep Tracker
 tags:
   - dsa
   - cpp

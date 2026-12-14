@@ -1,8 +1,14 @@
 ---
 title: "Cassandra Partition Keys and Clustering Keys: The Data Distribution Duo"
-date: "2026-05-20"
-excerpt: "How partition keys distribute data across nodes and clustering keys sort it within—and why understanding both is the foundation of Cassandra data modeling."
-tags: ["cassandra", "partition-key", "clustering-key", "data-modeling", "nosql", "distributed-databases"]
+date: 2026-05-20
+excerpt: How partition keys distribute data across nodes and clustering keys sort it within—and why understanding both is the foundation of Cassandra data modeling.
+tags:
+  - cassandra
+  - partition-key
+  - clustering-key
+  - data-modeling
+  - nosql
+  - distributed-databases
 ---
 
 # Cassandra Partition Keys and Clustering Keys: The Data Distribution Duo

@@ -1,28 +1,28 @@
-﻿---
+---
 title: "Components of AWS: Architectural Patterns & Decision Framework"
 course: "INT378: Advancements in Cloud and DevOps"
-category: "reference-guide"
-hub: "[[INT378 Master Strategy & Curriculum Roadmap]]"
+category: reference-guide
+hub: "[[00 - DevOps Master Hub & Study Itinerary]]"
 companion_guides:
   - "[[AWS Student Survival & Zero-Cost Playbook]]"
   - "[[INT378 Comprehensive Exam & Viva Voce Guide]]"
 core_services:
-  - "Amazon EC2"
-  - "Amazon S3"
-  - "Amazon RDS & Aurora"
-  - "Amazon DynamoDB"
-  - "Amazon SQS & SNS"
-  - "Amazon CloudWatch & Agent"
-  - "Amazon Inspector, Macie & GuardDuty"
-  - "AWS Auto Scaling & ALB"
-  - "AWS Resource Groups & Tag Editor"
+  - Amazon EC2
+  - Amazon S3
+  - Amazon RDS & Aurora
+  - Amazon DynamoDB
+  - Amazon SQS & SNS
+  - Amazon CloudWatch & Agent
+  - Amazon Inspector, Macie & GuardDuty
+  - AWS Auto Scaling & ALB
+  - AWS Resource Groups & Tag Editor
 tags:
   - int378
   - aws-architecture
   - decision-framework
   - scenario-patterns
   - interview-prep
-status: "completed"
+status: completed
 last_updated: 2026-11-20
 ---
 
@@ -392,17 +392,17 @@ flowchart TD
 
 ## Part 5: Quick Decision Matrix
 
-| **Problem** | **Wrong Answer** | **Right Answer** |
-|------------|-----------------|------------------|
-| Database high CPU from reads | Multi-AZ RDS | Read Replicas |
-| Database high availability | Read Replicas | Multi-AZ RDS |
-| Need EC2 memory metrics | CloudWatch (default) | CloudWatch Agent |
-| Detect PII in S3 | Inspector | Macie |
-| Scan EC2 for CVEs | Macie | Inspector |
-| Private subnet internet | Internet Gateway | NAT Gateway |
-| Decouple services | Direct HTTP | SQS/SNS |
-| Fan-out to many consumers | Multiple SQS sends | SNS → Multiple SQS |
-| Find resources by tag | Manual search per region | Resource Groups Tag Editor |
+| **Problem**                  | **Wrong Answer**         | **Right Answer**           |
+| ---------------------------- | ------------------------ | -------------------------- |
+| Database high CPU from reads | Multi-AZ RDS             | Read Replicas              |
+| Database high availability   | Read Replicas            | Multi-AZ RDS               |
+| Need EC2 memory metrics      | CloudWatch (default)     | CloudWatch Agent           |
+| Detect PII in S3             | Inspector                | Macie                      |
+| Scan EC2 for CVEs            | Macie                    | Inspector                  |
+| Private subnet internet      | Internet Gateway         | NAT Gateway                |
+| Decouple services            | Direct HTTP              | SQS/SNS                    |
+| Fan-out to many consumers    | Multiple SQS sends       | SNS → Multiple SQS         |
+| Find resources by tag        | Manual search per region | Resource Groups Tag Editor |
 
 ---
 

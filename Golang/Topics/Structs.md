@@ -1,9 +1,18 @@
 ---
 title: "Structs in Go: The Backbone of Domain Modeling"
-date: "2026-06-25"
-excerpt: "How to define, initialize, embed, tag, and control the visibility of structs in Go—and why they are not classes, but something more useful."
-tags: ["golang", "structs", "data-modeling", "go-basics", "type-system", "embedding", "memory-alignment"]
-aliases: ["Structs in Go: The Backbone of Domain Modeling", "Go Structs Deep Dive"]
+date: 2026-06-25
+excerpt: How to define, initialize, embed, tag, and control the visibility of structs in Go—and why they are not classes, but something more useful.
+tags:
+  - golang
+  - structs
+  - data-modeling
+  - go-basics
+  - type-system
+  - embedding
+  - memory-alignment
+aliases:
+  - "Structs in Go: The Backbone of Domain Modeling"
+  - Go Structs Deep Dive
 ---
 
 # Structs in Go: The Backbone of Domain Modeling

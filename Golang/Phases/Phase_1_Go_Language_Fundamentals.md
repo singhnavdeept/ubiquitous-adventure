@@ -1,6 +1,11 @@
 ---
-tags: [golang, roadmap, fundamentals, basics]
-aliases: ["Phase 1: Go Language Fundamentals"]
+tags:
+  - golang
+  - roadmap
+  - fundamentals
+  - basics
+aliases:
+  - "Phase 1: Go Language Fundamentals"
 ---
 # Phase 1: Go Language Fundamentals
 

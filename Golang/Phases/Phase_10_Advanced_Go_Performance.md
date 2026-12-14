@@ -1,6 +1,11 @@
 ---
-tags: [golang, roadmap, fundamentals, basics]
-aliases: ["Phase 10: Advanced Go & Performance"]
+tags:
+  - golang
+  - roadmap
+  - fundamentals
+  - basics
+aliases:
+  - "Phase 10: Advanced Go & Performance"
 ---
 # Phase 10: Advanced Go & Performance
 

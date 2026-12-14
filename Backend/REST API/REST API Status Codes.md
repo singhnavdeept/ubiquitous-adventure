@@ -1,8 +1,14 @@
 ---
 title: "REST API Status Codes: The Protocol of Trust Between Client and Server"
-date: "2026-06-23"
-excerpt: "Why 200, 400, 401, 404, 422, and 500 are not just numbers—they are a semantic contract, and violating them breaks the web's most widely deployed API architecture."
-tags: ["rest-api", "http", "status-codes", "api-design", "backend", "web-development"]
+date: 2026-06-23
+excerpt: Why 200, 400, 401, 404, 422, and 500 are not just numbers—they are a semantic contract, and violating them breaks the web's most widely deployed API architecture.
+tags:
+  - rest-api
+  - http
+  - status-codes
+  - api-design
+  - backend
+  - web-development
 ---
 
 # REST API Status Codes: The Protocol of Trust Between Client and Server

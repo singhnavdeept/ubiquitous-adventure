@@ -1,6 +1,12 @@
 ---
-tags: [golang, roadmap, http, rest, api]
-aliases: ["Phase 3: HTTP Servers & REST APIs"]
+tags:
+  - golang
+  - roadmap
+  - http
+  - rest
+  - api
+aliases:
+  - "Phase 3: HTTP Servers & REST APIs"
 ---
 \
 # Phase 3: HTTP Servers & REST APIs

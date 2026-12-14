@@ -1,8 +1,15 @@
 ---
 title: "Page and Block Storage: How Data Is Laid Out on Disk"
-date: "2026-06-15"
-excerpt: "Inside the 16KB universes where your rows live—how databases organize pages, link them together, and why a single byte update can rewrite an entire block."
-tags: ["storage-engines", "page-storage", "block-storage", "database-internals", "disk-layout", "innodb", "postgresql"]
+date: 2026-06-15
+excerpt: Inside the 16KB universes where your rows live—how databases organize pages, link them together, and why a single byte update can rewrite an entire block.
+tags:
+  - storage-engines
+  - page-storage
+  - block-storage
+  - database-internals
+  - disk-layout
+  - innodb
+  - postgresql
 ---
 
 # Page and Block Storage: How Data Is Laid Out on Disk

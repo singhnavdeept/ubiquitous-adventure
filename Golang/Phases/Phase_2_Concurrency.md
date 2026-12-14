@@ -1,6 +1,11 @@
 ---
-tags: [golang, roadmap, concurrency, goroutines]
-aliases: ["Phase 2: Concurrency"]
+tags:
+  - golang
+  - roadmap
+  - concurrency
+  - goroutines
+aliases:
+  - "Phase 2: Concurrency"
 ---
 
 # Phase 2: Concurrency

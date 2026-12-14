@@ -1,5 +1,5 @@
 ---
-title: "Loading Local Data into Apache Hive Partitions (WSL Ubuntu)"
+title: Loading Local Data into Apache Hive Partitions (WSL Ubuntu)
 tags:
   - big-data
   - hadoop

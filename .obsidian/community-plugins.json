@@ -1,7 +1,8 @@
 [
   "obsidian-excalidraw-plugin",
-  "pretty-properties",
   "mermaid-icons",
   "dataview",
-  "obsidian-minimal-settings"
+  "obsidian-minimal-settings",
+  "obsidian-pomodoro-plugin",
+  "obsidian-statusbar-pomo"
 ]

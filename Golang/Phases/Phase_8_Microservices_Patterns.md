@@ -1,6 +1,11 @@
 ---
-tags: [golang, roadmap, microservices, kafka]
-aliases: ["Phase 8: Microservices Patterns"]
+tags:
+  - golang
+  - roadmap
+  - microservices
+  - kafka
+aliases:
+  - "Phase 8: Microservices Patterns"
 ---
 # Phase 8: Microservices Patterns
 

@@ -1,6 +1,12 @@
 ---
-tags: [golang, roadmap, security, auth, jwt]
-aliases: ["Phase 5: Authentication & Security"]
+tags:
+  - golang
+  - roadmap
+  - security
+  - auth
+  - jwt
+aliases:
+  - "Phase 5: Authentication & Security"
 ---
 # Phase 5: Authentication & Security
 

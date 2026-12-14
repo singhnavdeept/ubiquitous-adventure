@@ -1,6 +1,12 @@
 ---
-tags: [golang, roadmap, databases, sql, redis]
-aliases: ["Phase 4: Databases"]
+tags:
+  - golang
+  - roadmap
+  - databases
+  - sql
+  - redis
+aliases:
+  - "Phase 4: Databases"
 ---
 # Phase 4: Databases
 

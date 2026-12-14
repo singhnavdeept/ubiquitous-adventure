@@ -1,6 +1,11 @@
 ---
-tags: [golang, roadmap, testing, mocking]
-aliases: ["Phase 6: Testing"]
+tags:
+  - golang
+  - roadmap
+  - testing
+  - mocking
+aliases:
+  - "Phase 6: Testing"
 ---
 # Phase 6: Testing
 

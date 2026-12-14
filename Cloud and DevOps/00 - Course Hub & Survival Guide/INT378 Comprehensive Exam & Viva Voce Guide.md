@@ -1,17 +1,19 @@
 ---
 title: "INT378: Comprehensive Exam & Viva Voce Guide"
 course: "INT378: Advancements in Cloud and DevOps"
-category: "reference-guide"
-hub: "[[INT378 Master Strategy & Curriculum Roadmap]]"
-purpose: "Exam Preparation & Viva Voce Mastery"
+category: reference-guide
+hub: "[[00 - DevOps Master Hub & Study Itinerary]]"
+purpose: Exam Preparation & Viva Voce Mastery
 total_questions: 30
-included_units:
-  - "[[Unit 1 - Advanced Cloud Infrastructure & Services]]"
-  - "[[Unit 2 - Infrastructure as Code (IaC)]]"
-  - "[[Unit 3 - Agile and CI-CD Practices for Scalable Systems]]"
-  - "[[Unit 4 - Monitoring, Metrics and Observability]]"
-  - "[[Unit 5 - DevSecOps, IAM and Cloud Security]]"
-  - "[[Unit 6 - Cloud-Native Development, Serverless & FinOps]]"
+included_stages:
+  - "[[01 - Plan & Cloud Architecture (Agile, VPC, Multi-Account Orgs & IAM Design)]]"
+  - "[[02 - Code (Linux Kernel, Git, Scripting, 12-Factor & IaC Coding)]]"
+  - "[[03 - Build (Container Runtimes, OverlayFS, Multi-Stage Dockerfiles & Artifacts)]]"
+  - "[[04 - Test (TDD-BDD Quality, DevSecOps Scanners, IaC Plan Testing & VAPT)]]"
+  - "[[05 - Release (YAML, Bitbucket Pipelines, GitHub Actions, Jenkins, OIDC & ECR)]]"
+  - "[[06 - Deploy (ECS Fargate, ALB, CloudFront-WAF, Lambda & Zero-Downtime Rollouts)]]"
+  - "[[07 - Operate (Aurora PG, Tenant RLS, SQS-Redis, Resiliency, SSM, Security & Compliance)]]"
+  - "[[08 - Monitor (Prometheus, Grafana, CloudWatch, SRE Incident Triage & FinOps)]]"
 tags:
   - int378/reference
   - exam-prep

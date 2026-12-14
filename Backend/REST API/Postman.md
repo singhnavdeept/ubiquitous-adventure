@@ -1,8 +1,15 @@
 ---
 title: "Postman: The Engineer's Interface for API Development and Testing"
-date: "2026-06-24"
-excerpt: "How to build collections, manage environments, chain requests with variables, authenticate properly, write test assertions, and document your API workflow—all inside Postman."
-tags: ["postman", "api-testing", "rest-api", "collections", "environments", "test-automation", "documentation"]
+date: 2026-06-24
+excerpt: How to build collections, manage environments, chain requests with variables, authenticate properly, write test assertions, and document your API workflow—all inside Postman.
+tags:
+  - postman
+  - api-testing
+  - rest-api
+  - collections
+  - environments
+  - test-automation
+  - documentation
 ---
 
 # Postman: The Engineer's Interface for API Development and Testing

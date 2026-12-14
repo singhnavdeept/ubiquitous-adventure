@@ -1,7 +1,7 @@
 ---
-title: "Visual Search System Design"
-date: "2026-06-25"
-excerpt: "A chapter-by-chapter breakdown of how to design a Pinterest-style visual search system — covering representation learning, contrastive training, evaluation metrics, and ANN serving infrastructure."
+title: Visual Search System Design
+date: 2026-06-25
+excerpt: A chapter-by-chapter breakdown of how to design a Pinterest-style visual search system — covering representation learning, contrastive training, evaluation metrics, and ANN serving infrastructure.
 tags:
   - machine-learning
   - system-design
@@ -14,9 +14,9 @@ tags:
   - interview-prep
   - MLOps
 aliases:
-  - "Pinterest Visual Search Design"
-  - "Image Retrieval ML System"
-  - "Visual Search Interview"
+  - Pinterest Visual Search Design
+  - Image Retrieval ML System
+  - Visual Search Interview
 ---
 
 # Visual Search System Design

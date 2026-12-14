@@ -1,5 +1,5 @@
 ---
-title: "Spring Boot REST API Flow & Implementation"
+title: Spring Boot REST API Flow & Implementation
 tags:
   - java
   - spring-boot

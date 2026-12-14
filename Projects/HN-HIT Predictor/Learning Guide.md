@@ -29,7 +29,7 @@
 
 ---
 
-## 1. Project Overview & Architecture
+# # 1. Project Overview & Architecture
 
 ### What Does This Project Do?
 
