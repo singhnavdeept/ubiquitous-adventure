@@ -13,12 +13,27 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "System Design/Deep Dives/Uber.md",
-                "mode": "source",
-                "source": false
+                "file": "Big Data/cluster/Spark.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Uber"
+              "title": "Spark"
+            }
+          },
+          {
+            "id": "66b4fa62a9cde31b",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.16.2"
             }
           },
           {
@@ -44,28 +59,29 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Questions/Graph Mastery 2000+.md",
+                "file": "Pomodoro Log.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Graph Mastery 2000+"
+              "title": "Pomodoro Log"
             }
           },
           {
             "id": "54e1d0afd85b41ac",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Excalidraw/DBMS 20th oct.md"
+                "file": "pondering/story.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "DBMS 20th oct"
+              "icon": "lucide-file",
+              "title": "story"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -154,8 +170,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 327.77146911621094,
-    "collapsed": true
+    "width": 327.77146911621094
   },
   "right": {
     "id": "988c8acdabdb7f89",
@@ -273,54 +288,55 @@
       "obsidian-statusbar-pomo:Start pomodoro": false
     }
   },
-  "active": "584ff5c0eee8afd5",
+  "active": "d2cd1ed4bed7c500",
   "lastOpenFiles": [
-    "System Design/Deep Dives/Dropbox.md",
-    "System Design/Deep Dives/High Concurrency Booking.md",
-    "System Design/Deep Dives/Redis.md",
-    "Untitled.md",
-    "Untitled.canvas",
-    "1.1 Data Models.md",
-    "Pomodoro Log.md",
-    "Dictionary.md",
-    "Cloud and DevOps/04 - Test/04 - Test (TDD-BDD Quality, DevSecOps Scanners, IaC Plan Testing & VAPT).md",
-    "Cloud and DevOps/03 - Build/03 - Build (Container Runtimes, OverlayFS, Multi-Stage Dockerfiles & Artifacts).md",
-    "Cloud and DevOps/02 - Code/02 - Code (Linux Kernel, Git, Scripting, 12-Factor & IaC Coding).md",
-    "Big Data/2. MapReduce and YARN.md",
-    "Big Data/1. Introduction to Hadoop and HDFS.md",
-    "DSA/Guides/DSA Pattern Questions.md",
+    "Big Data/cluster/RDD's.md",
+    "Big Data/cluster/Spark.md",
+    "Big Data/cluster/Kafka_and_PySpark_ML.md",
+    "Big Data/cluster/SparkSQL.md",
+    "Big Data/cluster/INT315_COMPLETE_EXAM_GUIDE.md",
+    "Big Data/cluster/Unit-4-Spark-SQL.md",
+    "Big Data/cluster/Unit-5-Kafka-and-Streaming.md",
+    "Big Data/cluster/Unit-2-Scala-Basics.md",
+    "Big Data/cluster/Unit-1-Spark-and-Hadoop.md",
+    "Big Data/cluster/Unit-3-RDD-and-GraphX.md",
+    "Excalidraw/Architecture of Cassandra.md",
+    "Assets/Pasted image 20261221215111.png",
+    "Assets/6c6720f9-0780-49c4-ae70-2291df8670ce.webp",
+    "Assets/a1bb7009-1489-4453-9259-3b9de7d516b1.webp",
     "System Design/Deep Dives/Uber.md",
-    "System Design/Deep Dives/Stripe Monolith.md",
-    "Cloud and DevOps/00 - Course Hub & Survival Guide/Components of AWS.md",
-    "Cloud and DevOps/00 - Course Hub & Survival Guide/AWS Student Survival & Zero-Cost Playbook.md",
-    "Cloud and DevOps/00 - Course Hub & Survival Guide/00 - DevOps Master Hub & Study Itinerary.md",
-    "Excalidraw/Drawing 2026-06-18 16.59.40.excalidraw.md",
+    "Untitled.canvas",
+    "Pomodoro Log.md",
+    "pondering/story.md",
+    "pondering/timeline.md",
+    "pondering/characters.md",
+    "mobile_prep/unit4_tableview.md",
+    "characters.md",
+    "pondering",
+    "mobile_prep/unit3_uikit_controls.md",
+    "mobile_prep/unit2_mvvm_lifecycle.md",
+    "mobile_prep/unit1_swift_basics.md",
+    "mobile_prep/00_viva_theory.md",
+    "mobile_prep/unit6_maps_webview.md",
+    "mobile_prep/unit5_templates_media.md",
+    "DSA/Questions/Graph Mastery 2000+.md",
+    "mobile_prep/unit6_maps_webview.swift",
+    "mobile_prep/unit5_templates_media.swift",
+    "mobile_prep/unit4_tableview.swift",
+    "mobile_prep/unit3_uikit_controls.swift",
+    "mobile_prep/unit2_mvvm_lifecycle.swift",
+    "mobile_prep/unit1_swift_basics.swift",
+    "mobile_prep",
+    "Excalidraw/DBMS 20th oct.md",
     "Assets/Pasted image 20261205064223.png",
     "Assets/Pasted image 20261205063551.png",
     "Assets/Pasted image 20261205062745.png",
     "Assets/Pasted image 20261205062640.png",
-    "Cloud and DevOps/01 - Plan/01 - Plan & Cloud Architecture (Agile, VPC, Multi-Account Orgs & IAM Design).md",
-    "Cloud and DevOps/00 - Course Hub & Survival Guide/INT378 Comprehensive Exam & Viva Voce Guide.md",
-    "Cloud and DevOps/06 - Deploy/06 - Deploy (ECS Fargate, ALB, CloudFront-WAF, Lambda & Zero-Downtime Rollouts).md",
-    "Cloud and DevOps/07 - Operate/07 - Operate (Aurora PG, Tenant RLS, SQS-Redis, Resiliency, SSM, Security & Compliance).md",
-    "Cloud and DevOps/07 - Operate/08 - Monitor/08 - Monitor (Prometheus, Grafana, CloudWatch, SRE Incident Triage & FinOps).md",
-    "DSA/Questions/M-ary Tree Lock Unlock.md",
     "Cloud and DevOps/07 - Operate/08 - Monitor/code/lab08-09-monitoring/prometheus.yml",
     "Cloud and DevOps/07 - Operate/08 - Monitor/code/lab08-09-monitoring/docker-compose.yml",
-    "Cloud and DevOps/07 - Operate/08 - Monitor/code/lab08-09-monitoring/alert_rules.yml",
-    "Cloud and DevOps/07 - Operate/08 - Monitor/code/lab08-09-monitoring",
-    "Cloud and DevOps/07 - Operate/08 - Monitor/code",
-    "Cloud and DevOps/06 - Deploy/code/lab10-serverless/template.yaml",
-    "Cloud and DevOps/06 - Deploy/code/lab10-serverless/lambda_function.py",
-    "Cloud and DevOps/06 - Deploy/code/lab10-serverless",
-    "Cloud and DevOps/06 - Deploy/code",
-    "Cloud and DevOps/05 - Release/code/lab06-07-jenkins-devsecops/Jenkinsfile.devsecops",
     "Assets/Pasted image 20261201114408.png",
     "Assets/Pasted Image 20261129233434_916.png",
     "Assets/Pasted Image 20261129231917_274.png",
-    "Assets/Pasted Image 20261122012607_415.png",
-    "Projects/HN-HIT Predictor/mltranfer.svg",
-    "Projects/HN-HIT Predictor/mermaid-diagram.svg",
     "Projects/HN-HIT predictor/Untitled.canvas"
   ]
 }

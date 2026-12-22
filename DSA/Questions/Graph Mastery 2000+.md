@@ -212,7 +212,7 @@ In a simple undirected graph (no self-loops, no duplicate edges), a component wi
 It is a **complete graph ($K_V$)** if and only if it achieves that exact maximum:
 $$E_{\text{component}} = \frac{V(V - 1)}{2}$$
 How do we count $E_{\text{component}}$ during a BFS/DFS without double-counting edges?
-By the **Handshaking Lemma**, the sum of degrees of all vertices in a component equals $2 \cdot E_{\text{component}}$! So just sum `len(adj[u])` over all $u$ in the component, and check if `deg_sum == V * (V - 1)`.
+By the **Handshaking Lemma**, the sum of degrees of all vertices in a component equals $2 \cdot E_{\text{component}}$  So just sum `len(adj[u])` over all $u$ in the component, and check if `deg_sum == V * (V - 1)`.
 
 *(Alternative invariant: every vertex $u$ in the component has `len(adj[u]) == V - 1`.)*
 
